@@ -125,7 +125,7 @@ pqguard encrypt document.pdf -r bob.pqg.pub -o document.pqg
 pqguard decrypt document.pqg --private-key bob.pqg.key
 
 # Specify output
-pqguard decrypt document.pqg -k bob.pqg.key -o document.pdf
+pqguard decrypt document.pqg --private-key bob.pqg.key -o document.pdf
 ```
 
 ### Verify
