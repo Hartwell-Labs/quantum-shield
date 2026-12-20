@@ -24,15 +24,15 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&height=45&lines=Post-quantum%20file%20encryption%20CLI%20%E2%80%94%20ML-KEM-768%20%2B%20AES-256-GCM)](https://github.com/BartoszOsiej/pqguard)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&height=45&lines=Post-quantum%20file%20encryption%20CLI%20%E2%80%94%20ML-KEM-768%20%2B%20AES-256-GCM)](https://github.com/Hartwell-Labs/quantum-shield)
 
 </div># 🔒 pqguard
 
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 ![Rust](https://img.shields.io/badge/Rust-2021-DEA584?style=flat-square&logo=rust)
 ![crates.io](https://img.shields.io/crates/v/pqguard?style=flat-square&label=crates.io&logo=rust)
-![CI](https://img.shields.io/github/actions/workflow/status/BartoszOsiej/pqguard/ci.yml?style=flat-square&label=CI)
-![OpenSSF](https://img.shields.io/ossf-scorecard/github.com/BartoszOsiej/pqguard?style=flat-square)
+![CI](https://img.shields.io/github/actions/workflow/status/Hartwell-Labs/quantum-shield/ci.yml?style=flat-square&label=CI)
+![OpenSSF](https://img.shields.io/ossf-scorecard/github.com/Hartwell-Labs/quantum-shield?style=flat-square)
 ![Downloads](https://img.shields.io/crates/d/pqguard?style=flat-square)
 
 **Post-quantum file encryption CLI** — ML-KEM-768 (FIPS 203) + AES-256-GCM
@@ -151,7 +151,7 @@ pqguard info alice.pqg.pub
 ## 🏗️ Building from Source
 
 ```bash
-git clone https://github.com/BartoszOsiej/pqguard
+git clone https://github.com/Hartwell-Labs/quantum-shield
 cd pqguard
 cargo build --release
 ```
@@ -180,11 +180,11 @@ The "harvest now, decrypt later" threat means data encrypted today with classica
 MIT
 ---
 
-![License](https://img.shields.io/github/license/BartoszOsiej/pqguard?style=flat-square)
-![Top Language](https://img.shields.io/github/languages/top/BartoszOsiej/pqguard?style=flat-square)
-![Last Commit](https://img.shields.io/github/last-commit/BartoszOsiej/pqguard?style=flat-square)
-![Repo Size](https://img.shields.io/github/repo-size/BartoszOsiej/pqguard?style=flat-square)
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/BartoszOsiej/pqguard/badge)](https://scorecard.dev/viewer/?uri=github.com/BartoszOsiej/pqguard)
+![License](https://img.shields.io/github/license/Hartwell-Labs/quantum-shield?style=flat-square)
+![Top Language](https://img.shields.io/github/languages/top/Hartwell-Labs/quantum-shield?style=flat-square)
+![Last Commit](https://img.shields.io/github/last-commit/Hartwell-Labs/quantum-shield?style=flat-square)
+![Repo Size](https://img.shields.io/github/repo-size/Hartwell-Labs/quantum-shield?style=flat-square)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Hartwell-Labs/quantum-shield/badge)](https://scorecard.dev/viewer/?uri=github.com/Hartwell-Labs/quantum-shield)
 ---
 
 ## 📺 Demo

@@ -5,7 +5,7 @@ Thank you for your interest in contributing to pqguard!
 ## Development Setup
 
 ```bash
-git clone https://github.com/BartoszOsiej/pqguard
+git clone https://github.com/Hartwell-Labs/quantum-shield
 cd pqguard
 cargo build
 cargo test

@@ -1,10 +1,10 @@
 [package]
 name = "pqguard"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 description = "Post-quantum file encryption CLI — ML-KEM-768 + AES-256-GCM"
 license = "MIT"
-repository = "https://github.com/BartoszOsiej/pqguard"
+repository = "https://github.com/Hartwell-Labs/quantum-shield"
 readme = "README.md"
 keywords = ["post-quantum", "cryptography", "ml-kem", "encryption", "cli"]
 categories = ["command-line-utilities", "cryptography"]
